@@ -1,0 +1,37 @@
+===== Log de Execução da Mini Linguagem =====
+Data: 2025-11-25 15:47:30.801524
+
+Sentenças analisadas:
+
+# ===== Testes de Movimento (AFD) ===== => REJEITADO
+movimento: INICIAR_FRENTE => ACEITO
+movimento: INICIAR_TRAS => ACEITO
+movimento: INICIAR_ESQUERDA => ACEITO
+movimento: INICIAR_DIREITA => ACEITO
+movimento: INICIAR_FRENTE INICIAR_CORRIDA => ACEITO
+movimento: INICIAR_TRAS INICIAR_CORRIDA => ACEITO
+movimento: INICIAR_ESQUERDA INICIAR_CORRIDA => ACEITO
+movimento: INICIAR_DIREITA INICIAR_CORRIDA => ACEITO
+movimento: INICIAR_FRENTE INICIAR_CORRIDA PARAR_CORRIDA => ACEITO
+movimento: INICIAR_TRAS PARAR_MOVIMENTO => ACEITO
+movimento: INICIAR_ESQUERDA PARAR_MOVIMENTO => ACEITO
+movimento: INICIAR_DIREITA PARAR_MOVIMENTO => ACEITO
+movimento: INICIAR_FRENTE PARAR_CORRIDA   # inválido => REJEITADO
+# ===== Testes de Interação (AFD) ===== => REJEITADO
+interacao: APROXIMAR => ACEITO
+interacao: APROXIMAR BOTAO_DE_INTERACAO => ACEITO
+interacao: APROXIMAR AFASTAR => ACEITO
+interacao: BOTAO_DE_INTERACAO => ACEITO
+interacao: AFASTAR => ACEITO
+interacao: INTERACAO_COMPLETA             # inválido => REJEITADO
+# ===== Testes de Sons (AFND) ===== => REJEITADO
+sons: INATIVIDADE => ACEITO
+sons: ENTRADA_AREA_ESPECIFICA => ACEITO
+sons: TEMPO_SEM_ACAO => ACEITO
+sons: MOVIMENTO => ACEITO
+sons: SILENCIO                            # inválido => REJEITADO
+# ===== Testes de Puzzle (AP) ===== => REJEITADO
+puzzle: C B A => ACEITO
+puzzle: C A B                             # inválido => REJEITADO
+puzzle: B C A                             # inválido => REJEITADO
+puzzle: C B                               # inválido => REJEITADO

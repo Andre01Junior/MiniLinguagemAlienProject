@@ -1,0 +1,35 @@
+# ===== Testes de Movimento (AFD) =====
+movimento: INICIAR_FRENTE
+movimento: INICIAR_TRAS
+movimento: INICIAR_ESQUERDA
+movimento: INICIAR_DIREITA
+movimento: INICIAR_FRENTE INICIAR_CORRIDA
+movimento: INICIAR_TRAS INICIAR_CORRIDA
+movimento: INICIAR_ESQUERDA INICIAR_CORRIDA
+movimento: INICIAR_DIREITA INICIAR_CORRIDA
+movimento: INICIAR_FRENTE INICIAR_CORRIDA PARAR_CORRIDA
+movimento: INICIAR_TRAS PARAR_MOVIMENTO
+movimento: INICIAR_ESQUERDA PARAR_MOVIMENTO
+movimento: INICIAR_DIREITA PARAR_MOVIMENTO
+movimento: INICIAR_FRENTE PARAR_CORRIDA   # inválido
+
+# ===== Testes de Interação (AFD) =====
+interacao: APROXIMAR
+interacao: APROXIMAR BOTAO_DE_INTERACAO
+interacao: APROXIMAR AFASTAR
+interacao: BOTAO_DE_INTERACAO
+interacao: AFASTAR
+interacao: INTERACAO_COMPLETA             # inválido
+
+# ===== Testes de Sons (AFND) =====
+sons: INATIVIDADE
+sons: ENTRADA_AREA_ESPECIFICA
+sons: TEMPO_SEM_ACAO
+sons: MOVIMENTO
+sons: SILENCIO                            # inválido
+
+# ===== Testes de Puzzle (AP) =====
+puzzle: C B A
+puzzle: C A B                             # inválido
+puzzle: B C A                             # inválido
+puzzle: C B                               # inválido
